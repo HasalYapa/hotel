@@ -24,7 +24,7 @@ export default function Preloader() {
                     exit={{
                         opacity: 0,
                         y: "-100%",
-                        transition: { duration: 1.2, ease: [0.76, 0, 0.24, 1] }
+                        transition: { duration: 1.2, ease: [0.76, 0, 0.24, 1] as const }
                     }}
                     className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-black overflow-hidden"
                 >

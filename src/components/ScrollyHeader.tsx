@@ -120,7 +120,7 @@ export default function ScrollyHeader() {
                             initial={{ opacity: 1 }}
                             exit={{
                                 opacity: 0,
-                                transition: { duration: 1, ease: [0.76, 0, 0.24, 1] }
+                                transition: { duration: 1, ease: [0.76, 0, 0.24, 1] as const }
                             }}
                             className="absolute inset-0 flex flex-col items-center justify-center bg-black z-50 overflow-hidden"
                         >

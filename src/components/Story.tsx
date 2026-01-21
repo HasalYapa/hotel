@@ -12,7 +12,7 @@ export default function Story() {
                         initial={{ opacity: 0, scale: 0.95 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+                        transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] as const }}
                         className="aspect-[3/4] relative overflow-hidden group shadow-2xl"
                     >
                         <Image

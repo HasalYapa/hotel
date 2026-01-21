@@ -2,7 +2,7 @@
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import {
     GlassWater,
     ChevronDown,
@@ -42,7 +42,7 @@ export default function BookTablePage() {
     };
 
     // Animation variants
-    const containerVariants = {
+    const containerVariants: Variants = {
         hidden: { opacity: 0 },
         visible: {
             opacity: 1,
@@ -53,7 +53,7 @@ export default function BookTablePage() {
         }
     };
 
-    const itemVariants = {
+    const itemVariants: Variants = {
         hidden: { opacity: 0, y: 30 },
         visible: {
             opacity: 1,
@@ -65,7 +65,7 @@ export default function BookTablePage() {
         }
     };
 
-    const cardVariants = {
+    const cardVariants: Variants = {
         initial: { scale: 1 },
         hover: {
             scale: 1.05,
